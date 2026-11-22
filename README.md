@@ -58,11 +58,20 @@ This hook catches mistakes, not attacks. Script files, inline Python, base64 and
 
 This hook is the sample from one chapter of a manual for non-developers who run a live server with Claude Code as their whole staff: roles, memory, verification, alerts, cost control, more hooks and recovery.
 
-The manual: https://deskof0ne.gumroad.com/l/rponee. It costs 123 EUR. This hook works without it and stays free. Everything Desk of 0ne offers, from free to a 1 EUR server checklist up: https://deskof0ne.github.io
+The manual: https://deskof0ne.gumroad.com/l/rponee. It costs 39 EUR. This hook works without it and stays free. Everything else from Desk of 0ne, including a free server checklist: https://deskof0ne.github.io
 
 Independent project, not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic.
 
 This hook will have gaps. If it lets a destructive command through, or blocks a harmless one, open an issue with the exact command. Every report becomes a test case first, then a fix.
+
+## Related guides (free)
+
+- [Block dangerous commands in Claude Code with a hook](https://deskof0ne.github.io/guides/claude-code-hooks-block-dangerous-commands.html)
+- [Permissions: allow, ask, deny in settings](https://deskof0ne.github.io/guides/claude-code-permissions-allow-deny-settings.html)
+- [Run Claude Code safely on a server](https://deskof0ne.github.io/guides/run-claude-code-safely-on-a-server.html)
+- [CLAUDE.md best practices and imports](https://deskof0ne.github.io/guides/claude-md-best-practices-imports.html)
+- [Run Claude Code unattended with cron or systemd](https://deskof0ne.github.io/guides/run-claude-code-unattended-cron-systemd.html)
+- All guides: https://deskof0ne.github.io/guides/
 
 ## License
 
